@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="css/styles.css" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="main">
+    <section class="imagen" >
+     <picture>
+        <source media="(max-width: 600px)" srcset="images/image-product-mobile.jpg">
+        <img class="producto-imagen" src="images/image-product-desktop.jpg" alt="imagen del producto">
+      </picture>
+    </section>
+    
+    <section class="datos">
+      <h3>PERFUME</h3>
+
+      <h1>Gabrielle Essence Eau De Parfum</h1>
+
+      <p>
+        A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+        Perfumer-Creator for the House of CHANEL.
+      </p>
+      <div class="precio">
+        <span class="precio1">$149.99</span>
+        <span class="precio2">$169.99</span>
+      </div>
+      
+
+    <button>
+      <img src="images/icon-cart.svg" alt="icono">
+      Add to Cart
+    </button>
+    </section>
+    
+
+  </div>
+
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Boajsen</a>.
+  </div>
+</body>
+</html>
